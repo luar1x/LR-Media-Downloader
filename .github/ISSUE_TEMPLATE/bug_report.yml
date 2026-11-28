@@ -1,0 +1,49 @@
+name: Hata bildirimi
+description: Çalışmayan bir şeyi bildir
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Bildirimden önce **Ayarlar → İndirme motoru → Şimdi güncelle** ile yt-dlp'yi güncellemeyi dene; site kaynaklı sorunların çoğu böyle çözülür.
+  - type: textarea
+    id: what
+    attributes:
+      label: Ne oldu?
+      description: Sorunu ve ne beklediğini kısaca anlat.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Nasıl tekrarlanır?
+      placeholder: |
+        1. Video Downloader'a şu bağlantıyı yapıştırdım: ...
+        2. 1080p MP4 seçtim
+        3. İndir'e bastım
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Bağlantı
+      description: Sorunun yaşandığı içeriğin bağlantısı (herkese açıksa).
+  - type: input
+    id: versions
+    attributes:
+      label: Sürümler
+      description: Ayarlar penceresinin en altındaki uygulama sürümü ve Ana Menü'nün sağ üstündeki yt-dlp sürümü.
+      placeholder: "LR Media Downloader 1.0.0, yt-dlp 2026.11.23"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows sürümü
+      placeholder: "Windows 11 24H2"
+  - type: textarea
+    id: log
+    attributes:
+      label: Motor kaydı
+      description: Download Manager'da satırdaki … düğmesiyle açılan kayıt. Kişisel bilgi içeren kısımları sil.
+      render: text
